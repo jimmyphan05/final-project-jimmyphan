@@ -1,0 +1,119 @@
+{
+  "dogs": [
+    {
+      "id": "0",
+      "name": "Blu",
+      "age": "3",
+      "gender": "Male",
+      "breedId": "0",
+      "dateTakenIn": "2024-06-15",
+      "lastVetVisit": "2025-12-09",
+      "medications": "worms, flea",
+      "description": "Friendly dalmatian who loves to play fetch and run in open fields. Great with kids!"
+    },
+    {
+      "id": "1",
+      "name": "Jacky",
+      "age": "10",
+      "gender": "Female",
+      "breedId": "1",
+      "dateTakenIn": "2023-03-20",
+      "lastVetVisit": "2025-02-10",
+      "medications": "worms",
+      "description": "Senior girl who loves gentle walks and naps. Perfect for a quiet home."
+    },
+    {
+      "id": "3",
+      "name": "Scout",
+      "age": "1",
+      "gender": "Male",
+      "breedId": "3",
+      "dateTakenIn": "2025-12-01",
+      "lastVetVisit": "2025-12-05",
+      "medications": "ear infection medication",
+      "description": "Super energetic puppy! Needs an active family with a yard."
+    }
+  ],
+  "breeds": [
+    {
+      "id": "0",
+      "name": "Dalmatian"
+    },
+    {
+      "id": "1",
+      "name": "German Shepherd"
+    },
+    {
+      "id": "2",
+      "name": "Golden Retriever"
+    },
+    {
+      "id": "3",
+      "name": "Labrador Retriever"
+    },
+    {
+      "id": "4",
+      "name": "Beagle"
+    },
+    {
+      "id": "5",
+      "name": "Poodle"
+    }
+  ],
+  "vaccines": [
+    {
+      "id": "0",
+      "name": "DHPP"
+    },
+    {
+      "id": "1",
+      "name": "Rabies"
+    },
+    {
+      "id": "2",
+      "name": "Bortadella"
+    },
+    {
+      "id": "3",
+      "name": "Leptospirosis"
+    },
+    {
+      "id": "4",
+      "name": "Lyme Disease"
+    }
+  ],
+  "vaccinations": [
+    {
+      "id": "5",
+      "dogId": "3",
+      "vaccineId": "4"
+    },
+    {
+      "dogId": "0",
+      "vaccineId": "1",
+      "id": "S3t-Hao"
+    },
+    {
+      "dogId": "0",
+      "vaccineId": "3",
+      "id": "b1IWD1Q"
+    },
+    {
+      "dogId": "0",
+      "vaccineId": "4",
+      "id": "hK1VL9B"
+    },
+    {
+      "dogId": "1",
+      "vaccineId": "0",
+      "id": "mLp62C2"
+    }
+  ],
+  "favorites": [
+    {
+      "dogId": "0",
+      "dateAdded": "2025-12-09T22:11:13.454Z",
+      "id": 1
+    }
+  ]
+}
